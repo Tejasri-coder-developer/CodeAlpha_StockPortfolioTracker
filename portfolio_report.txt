@@ -1,0 +1,6 @@
+PORTFOLIO SUMMARY
+=================
+
+GOOGL | Quantity: 5 | Price: $140 | Value: $700
+
+Total Investment Value = $700
